@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "RemixFlow",
+    "subtitle": "Built with Zara",
+    "description": "RemixFlow is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://2f27c44e5c4f471aaad89968e8285ab6-xpzu-2hvqm69br-vistara.vercel.app",
+    "splashImageUrl": "https://2f27c44e5c4f471aaad89968e8285ab6-xpzu-2hvqm69br-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://2f27c44e5c4f471aaad89968e8285ab6-xpzu-2hvqm69br-vistara.vercel.app/image.png",
+    "tagline": "RemixFlow",
+    "screenshotUrls": [
+      "https://2f27c44e5c4f471aaad89968e8285ab6-xpzu-2hvqm69br-vistara.vercel.app/screenshot.png",
+      "https://2f27c44e5c4f471aaad89968e8285ab6-xpzu-2hvqm69br-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://2f27c44e5c4f471aaad89968e8285ab6-xpzu-2hvqm69br-vistara.vercel.app/api/webhook"
+  }
+}
