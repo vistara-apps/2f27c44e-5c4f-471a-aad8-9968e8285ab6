@@ -61,7 +61,7 @@ export function TopNavigation() {
         {/* Wallet Connection */}
         <div className="ml-4">
           {address ? (
-            <Identity address={address} />
+            <Identity address={address}>{address}</Identity>
           ) : (
             <ConnectWallet />
           )}
